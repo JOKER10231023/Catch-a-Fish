@@ -1,19 +1,36 @@
-# Catch a Fish! — Final v3 Map
+# Catch a Fish! — FINAL v3 Roblox World
 
-Roblox Studio world project for the Catch a Fish! game design.
+Static Roblox Studio map, prepared from the **Catch a Fish!** game design.
 
-## Planned deliverables
+## Download
 
-- `Catch_a_Fish_Map_FINAL_v3.rbxlx` — full Studio world
-- `Catch_a_Fish_Map_FINAL_v3_Performance.rbxlx` — lighter world
-- `Catch_a_Fish_FINAL_v3_Source.zip` — source scripts and verification files
+After the **Assemble FINAL v3 Roblox Studio map** GitHub Action succeeds, download `Catch_a_Fish_Map_FINAL_v3.rbxlx` from the root of this repository.
 
-**Upload status:** World binaries and source archive are **not yet uploaded** to this repository. Do not use this repository as the map download until those files appear.
+If the built file is not yet present, clone this repository and run:
 
-## Opening the world
+```sh
+python3 scripts/reassemble.py
+```
 
-In Roblox Studio, select **File → Open from File** and choose the `.rbxlx` file once it has been uploaded. Make a backup before merging it into an existing place.
+The script reconstructs the **exact original** FINAL v3 file from the 70 checked-in text pieces and validates its length and SHA-256. No private services, Roblox credentials, or external packages required.
+
+## Opening in Roblox Studio
+
+In Studio use **File → Open from File** and select `Catch_a_Fish_Map_FINAL_v3.rbxlx`. Optionally save a separate copy as `.rbxl`.
 
 ## Scope
 
-Static map only: six home plots and aquariums, four plaza facilities, six fishing spots, and 15 water regions along a 9,000-stud channel. No gameplay, economy, or player allocation scripts are included. Studio runtime testing has not been completed.
+- 600×240 plaza with 6 residential plots, spawn locations and above-ground display aquariums
+- 4 shop/facility buildings with interiors
+- 300×24 fishing deck and 6 fishing stations
+- 15 ocean regions, each 600 studs long and 300 studs wide (9,000 studs total)
+- Landmark art, coastal terrain and static scenery
+
+**Map only:** no functional fishing, inventory, aquariums, economy, UI, save system, or slot allocation logic. Roblox Studio runtime/visual validation has not been completed. This world is an independent Place: protect your existing project before merging.
+
+## Integrity
+
+FINAL v3 size: **4,333,811 bytes**  
+SHA-256: `9835dce3fc9f25052d5ea39c7ecea0c7b80385345f604c73311fa2ac1074c655`
+
+The files in `segments/final/` are transport fragments, not separate game assets.

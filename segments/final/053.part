@@ -1,0 +1,1000 @@
+                <R01>0</R01>
+                <R02>0.3420201</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.3420201</R20>
+                <R21>0</R21>
+                <R22>0.9396926</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001022" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>20</X>
+                <Y>21</Y>
+                <Z>23</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-208</X>
+                <Y>14.5</Y>
+                <Z>-7892</Z>
+                <R00>0.9816272</R00>
+                <R01>0</R01>
+                <R02>0.190809</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.190809</R20>
+                <R21>0</R21>
+                <R22>0.9816272</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001023" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>18</X>
+                <Y>25</Y>
+                <Z>24</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-230</X>
+                <Y>16.5</Y>
+                <Z>-7840</Z>
+                <R00>0.9781476</R00>
+                <R01>0</R01>
+                <R02>0.2079117</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.2079117</R20>
+                <R21>0</R21>
+                <R22>0.9781476</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001024" class="Part">
+            <Properties>
+              <string name="Name">Inner Channel Bank</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>82</X>
+                <Y>26</Y>
+                <Z>600</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>191</X>
+                <Y>-13</Y>
+                <Z>-8100</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001025" class="Part">
+            <Properties>
+              <string name="Name">Bank Ridge</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>40</X>
+                <Y>8</Y>
+                <Z>600</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>238</X>
+                <Y>3</Y>
+                <Z>-8100</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001026" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>10</X>
+                <Y>40</Y>
+                <Z>25</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>196</X>
+                <Y>24</Y>
+                <Z>-8360</Z>
+                <R00>0.9848078</R00>
+                <R01>0</R01>
+                <R02>-0.1736482</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.1736482</R20>
+                <R21>0</R21>
+                <R22>0.9848078</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001027" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>13</X>
+                <Y>30</Y>
+                <Z>17</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>196</X>
+                <Y>19</Y>
+                <Z>-8308</Z>
+                <R00>0.9510565</R00>
+                <R01>0</R01>
+                <R02>0.309017</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.309017</R20>
+                <R21>0</R21>
+                <R22>0.9510565</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001028" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>14</X>
+                <Y>35</Y>
+                <Z>34</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>230</X>
+                <Y>21.5</Y>
+                <Z>-8256</Z>
+                <R00>0.9848078</R00>
+                <R01>0</R01>
+                <R02>0.1736482</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.1736482</R20>
+                <R21>0</R21>
+                <R22>0.9848078</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001029" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>18</X>
+                <Y>17</Y>
+                <Z>20</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>225</X>
+                <Y>12.5</Y>
+                <Z>-8204</Z>
+                <R00>0.9781476</R00>
+                <R01>0</R01>
+                <R02>0.2079117</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.2079117</R20>
+                <R21>0</R21>
+                <R22>0.9781476</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001030" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>17</X>
+                <Y>25</Y>
+                <Z>30</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>218</X>
+                <Y>16.5</Y>
+                <Z>-8152</Z>
+                <R00>0.9743701</R00>
+                <R01>0</R01>
+                <R02>0.2249511</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.2249511</R20>
+                <R21>0</R21>
+                <R22>0.9743701</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001031" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>9</X>
+                <Y>13</Y>
+                <Z>17</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>233</X>
+                <Y>10.5</Y>
+                <Z>-8100</Z>
+                <R00>0.9902681</R00>
+                <R01>0</R01>
+                <R02>0.1391731</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.1391731</R20>
+                <R21>0</R21>
+                <R22>0.9902681</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001032" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>21</X>
+                <Y>35</Y>
+                <Z>15</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>224</X>
+                <Y>21.5</Y>
+                <Z>-8048</Z>
+                <R00>0.9925462</R00>
+                <R01>0</R01>
+                <R02>0.1218693</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.1218693</R20>
+                <R21>0</R21>
+                <R22>0.9925462</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001033" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>19</X>
+                <Y>30</Y>
+                <Z>16</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>208</X>
+                <Y>19</Y>
+                <Z>-7996</Z>
+                <R00>0.9961947</R00>
+                <R01>0</R01>
+                <R02>0.08715574</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.08715574</R20>
+                <R21>0</R21>
+                <R22>0.9961947</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001034" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>16</X>
+                <Y>24</Y>
+                <Z>30</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>203</X>
+                <Y>16</Y>
+                <Z>-7944</Z>
+                <R00>0.9945219</R00>
+                <R01>0</R01>
+                <R02>-0.1045285</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.1045285</R20>
+                <R21>0</R21>
+                <R22>0.9945219</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001035" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>15</X>
+                <Y>18</Y>
+                <Z>32</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>207</X>
+                <Y>13</Y>
+                <Z>-7892</Z>
+                <R00>0.9961947</R00>
+                <R01>0</R01>
+                <R02>-0.08715574</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.08715574</R20>
+                <R21>0</R21>
+                <R22>0.9961947</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001036" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>16</X>
+                <Y>22</Y>
+                <Z>33</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>196</X>
+                <Y>15</Y>
+                <Z>-7840</Z>
+                <R00>0.9816272</R00>
+                <R01>0</R01>
+                <R02>0.190809</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.190809</R20>
+                <R21>0</R21>
+                <R22>0.9816272</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001037" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-200</X>
+                <Y>14</Y>
+                <Z>-8100</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001038" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-200.9289</X>
+                <Y>16</Y>
+                <Z>-8092.929</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001039" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-208</X>
+                <Y>18</Y>
+                <Z>-8088</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001040" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-217.8995</X>
+                <Y>20</Y>
+                <Z>-8090.101</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001041" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-224</X>
+                <Y>22</Y>
+                <Z>-8100</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001042" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-220.7279</X>
+                <Y>24</Y>
+                <Z>-8112.728</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001043" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-208</X>
+                <Y>26</Y>
+                <Z>-8120</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001044" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-192.4437</X>
+                <Y>28</Y>
+                <Z>-8115.556</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001045" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-184</X>
+                <Y>30</Y>
+                <Z>-8100</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001046" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-189.6152</X>
+                <Y>32</Y>
+                <Z>-8081.615</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001047" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-208</X>
+                <Y>34</Y>
+                <Z>-8072</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001048" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>
+                <Y>8</Y>
+                <Z>8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-229.2132</X>
+                <Y>36</Y>
+                <Z>-8078.787</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001049" class="Part">
+            <Properties>
+              <string name="Name">Nebula Spiral Orb</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.69411765</R>
+                <G>0.50196078</G>
+                <B>0.90980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8</X>

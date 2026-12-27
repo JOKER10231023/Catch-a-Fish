@@ -1,0 +1,31 @@
+name: Assemble FINAL v3 Roblox Studio map
+on:
+  push:
+    paths:
+      - 'segments/final/**'
+      - 'scripts/reassemble.py'
+      - '.github/workflows/assemble-map.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Rebuild and verify original map
+        run: python3 scripts/reassemble.py
+      - name: Publish verified rbxlx to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Catch_a_Fish_Map_FINAL_v3.rbxlx
+          if git diff --cached --quiet; then
+            echo 'Map already up to date'
+          else
+            git commit -m 'Publish verified FINAL v3 Roblox Studio world'
+            git push origin HEAD:main
+          fi

@@ -1,0 +1,1000 @@
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001565" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.45882353</R>
+                <G>0.61176471</G>
+                <B>0.47058824</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>12.202045155636048</X>
+                <Y>9</Y>
+                <Z>11.744419163322677</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-336.8656</X>
+                <Y>19.27369</Y>
+                <Z>54.03409</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001566" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001567" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>12.916972554385339</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>322.8288</X>
+                <Y>14.45849</Y>
+                <Z>64.37482</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001568" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.54509804</G>
+                <B>0.43921569</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>12.886354174690629</X>
+                <Y>9</Y>
+                <Z>12.709710619041099</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>322.8288</X>
+                <Y>22.91697</Y>
+                <Z>64.37482</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001569" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001570" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>12.264019227427486</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-341.7224</X>
+                <Y>14.13201</Y>
+                <Z>98.77153</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001571" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.45882353</R>
+                <G>0.61176471</G>
+                <B>0.47058824</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>11.406690226990971</X>
+                <Y>9</Y>
+                <Z>12.520431847077074</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-341.7224</X>
+                <Y>22.26402</Y>
+                <Z>98.77153</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001572" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001573" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>11.247463753342688</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-330.7382</X>
+                <Y>13.62373</Y>
+                <Z>247.0995</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001574" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.45882353</R>
+                <G>0.61176471</G>
+                <B>0.47058824</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>12.917051951761227</X>
+                <Y>9</Y>
+                <Z>10.326595520775179</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-330.7382</X>
+                <Y>21.24746</Y>
+                <Z>247.0995</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001575" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>9.815593739818809</X>
+              <Y>8.539377913733151</Y>
+              <Z>8.565610637157448</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>175.201</X>
+              <Y>8</Y>
+              <Z>284.4784</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001576" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>7.884953453966157</X>
+              <Y>8.884607479757841</Y>
+              <Z>5.247270557195817</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>188.8313</X>
+              <Y>8</Y>
+              <Z>280.9658</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001577" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>5.50965396674161</X>
+              <Y>5.598993904965168</Y>
+              <Z>10.767941410590502</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-119.7495</X>
+              <Y>8</Y>
+              <Z>283.9201</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001578" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>10.982517466639695</X>
+              <Y>5.251781026264766</Y>
+              <Z>6.148774782166129</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>161.1362</X>
+              <Y>8</Y>
+              <Z>278.4007</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001579" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>4.094500539889882</X>
+              <Y>5.288006081437045</Y>
+              <Z>9.781997783527258</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>108.876</X>
+              <Y>8</Y>
+              <Z>274.2028</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001580" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>9.683782276202763</X>
+              <Y>5.1409529277234</Y>
+              <Z>8.271105841269515</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>182.0522</X>
+              <Y>8</Y>
+              <Z>273.0682</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001581" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>6.627889072243564</X>
+              <Y>6.177898343597075</Y>
+              <Z>5.311778454602697</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>10.71036</X>
+              <Y>8</Y>
+              <Z>282.9148</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001582" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>4.35200574773048</X>
+              <Y>8.418282569395894</Y>
+              <Z>8.025413714992467</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>238.2159</X>
+              <Y>8</Y>
+              <Z>285.5338</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001583" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>6.2064545989174835</X>
+              <Y>5.170025999651957</Y>
+              <Z>7.958069532352712</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-287.2556</X>
+              <Y>8</Y>
+              <Z>278.1252</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001584" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>4.5397943192851935</X>
+              <Y>7.080856341054872</Y>
+              <Z>9.720998363206398</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-6.972865</X>
+              <Y>8</Y>
+              <Z>278.7214</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001585" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>5.286295278714201</X>
+              <Y>8.062209236358605</Y>
+              <Z>10.56234134005932</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>172.8809</X>
+              <Y>8</Y>
+              <Z>277.0542</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001586" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>4.663859690175088</X>
+              <Y>8.110749089630104</Y>
+              <Z>4.563599067943592</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>288.5288</X>
+              <Y>8</Y>
+              <Z>269.8376</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001587" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>8.668461726747463</X>
+              <Y>5.7805896564474635</Y>
+              <Z>8.552321713082165</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>99.82882</X>
+              <Y>8</Y>
+              <Z>278.2691</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001588" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>7.048979883193695</X>
+              <Y>7.501081978266602</Y>
+              <Z>10.953671483864824</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-161.9305</X>
+              <Y>8</Y>
+              <Z>283.0625</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001589" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>5.126019116998786</X>
+              <Y>6.768194665144393</Y>
+              <Z>5.740979570800757</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-295.7501</X>
+              <Y>8</Y>
+              <Z>280.7599</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001590" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>8.8086146599612</X>
+              <Y>6.054244540379784</Y>
+              <Z>6.502990021754474</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>72.06874</X>
+              <Y>8</Y>
+              <Z>278.6504</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001591" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>4.221995583524377</X>
+              <Y>7.64057874364644</Y>
+              <Z>9.5639943338522</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>240.2205</X>
+              <Y>8</Y>
+              <Z>272.3948</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001592" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>10.741183924583467</X>
+              <Y>7.539136932375202</Y>
+              <Z>9.508743102036867</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>21.97507</X>
+              <Y>8</Y>
+              <Z>275.7035</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001593" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>8.671880121215708</X>
+              <Y>6.0135684562450304</Y>
+              <Z>6.420251061660994</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>33.53279</X>
+              <Y>8</Y>
+              <Z>273.7558</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0001594" class="Part">
+          <Properties>
+            <string name="Name">Rear Cliff Shrub</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">false</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">0</token>
+            <Color3 name="Color">
+              <R>0.39607843</R>
+              <G>0.55294118</G>
+              <B>0.44705882</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>8.703165813986484</X>
+              <Y>5.302242639925989</Y>
+              <Z>9.30690051761005</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-166.9465</X>
+              <Y>8</Y>
+              <Z>279.2702</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>

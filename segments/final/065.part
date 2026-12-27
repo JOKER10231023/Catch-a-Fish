@@ -1,0 +1,1000 @@
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001448" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.45882353</R>
+                <G>0.61176471</G>
+                <B>0.47058824</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>10.28792740627256</X>
+                <Y>9</Y>
+                <Z>9.643123744571415</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-344.9954</X>
+                <Y>23.39545</Y>
+                <Z>15.17786</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001449" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001450" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>13.846400199763444</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>347.5494</X>
+                <Y>14.9232</Y>
+                <Z>207.0895</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001451" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.54509804</G>
+                <B>0.43921569</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>11.745137457506537</X>
+                <Y>9</Y>
+                <Z>10.368975429308867</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>347.5494</X>
+                <Y>23.8464</Y>
+                <Z>207.0895</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001452" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001453" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>14.580794461779183</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>342.3136</X>
+                <Y>15.2904</Y>
+                <Z>118.1496</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001454" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.54509804</G>
+                <B>0.43921569</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>12.193001101139316</X>
+                <Y>9</Y>
+                <Z>10.159498750048853</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>342.3136</X>
+                <Y>24.58079</Y>
+                <Z>118.1496</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001455" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001456" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>12.07631231039933</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-333.5881</X>
+                <Y>14.03816</Y>
+                <Z>21.49501</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001457" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.45882353</R>
+                <G>0.61176471</G>
+                <B>0.47058824</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>14.26959290309355</X>
+                <Y>9</Y>
+                <Z>10.789130317874204</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-333.5881</X>
+                <Y>22.07631</Y>
+                <Z>21.49501</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001458" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001459" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>14.098263795944863</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>328.7111</X>
+                <Y>15.04913</Y>
+                <Z>107.266</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001460" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.32941176</R>
+                <G>0.50588235</G>
+                <B>0.42352941</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>14.949748405041657</X>
+                <Y>9</Y>
+                <Z>9.802830388759048</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>328.7111</X>
+                <Y>24.09826</Y>
+                <Z>107.266</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001461" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001462" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>14.979017547159046</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-340.9135</X>
+                <Y>15.48951</Y>
+                <Z>251.3186</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001463" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.32941176</R>
+                <G>0.50588235</G>
+                <B>0.42352941</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>12.293186878190339</X>
+                <Y>9</Y>
+                <Z>12.899141795219812</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-340.9135</X>
+                <Y>24.97902</Y>
+                <Z>251.3186</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001464" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001465" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>13.30446042518697</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>348.6164</X>
+                <Y>14.65223</Y>
+                <Z>205.9649</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001466" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.32941176</R>
+                <G>0.50588235</G>
+                <B>0.42352941</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>10.684347487178872</X>
+                <Y>9</Y>
+                <Z>10.058318675386964</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>348.6164</X>
+                <Y>23.30446</Y>
+                <Z>205.9649</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001467" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001468" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>12.027787474281382</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>336.7552</X>
+                <Y>14.01389</Y>
+                <Z>86.66093</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001469" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.54509804</G>
+                <B>0.43921569</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>11.201005171747791</X>
+                <Y>9</Y>
+                <Z>9.901040453412387</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>336.7552</X>
+                <Y>22.02779</Y>
+                <Z>86.66093</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001470" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001471" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>16.763090046359988</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-321.5075</X>
+                <Y>16.38155</Y>
+                <Z>66.66048</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001472" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.32941176</R>
+                <G>0.50588235</G>
+                <B>0.42352941</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>12.245938884440937</X>
+                <Y>9</Y>
+                <Z>10.142932785276379</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-321.5075</X>
+                <Y>26.76309</Y>
+                <Z>66.66048</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001473" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001474" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>9.810621869875913</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-327.5674</X>
+                <Y>12.90531</Y>
+                <Z>109.126</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001475" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.45882353</R>
+                <G>0.61176471</G>
+                <B>0.47058824</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>11.407560211846159</X>
+                <Y>9</Y>
+                <Z>10.657859571925224</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-327.5674</X>
+                <Y>19.81062</Y>
+                <Z>109.126</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001476" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001477" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>14.349671252627195</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>346.3907</X>
+                <Y>15.17484</Y>
+                <Z>193.2511</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001478" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.54509804</G>
+                <B>0.43921569</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>10.844619403660234</X>
+                <Y>9</Y>
+                <Z>10.678383614849345</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>346.3907</X>
+                <Y>24.34967</Y>
+                <Z>193.2511</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001479" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001480" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>14.454296695884045</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>346.2592</X>
+                <Y>15.22715</Y>
+                <Z>112.9657</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001481" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.54509804</G>
+                <B>0.43921569</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>11.037802092243384</X>
+                <Y>9</Y>
+                <Z>12.445633123530149</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>346.2592</X>
+                <Y>24.4543</Y>
+                <Z>112.9657</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001482" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001483" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>13.648983971985558</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>342.0344</X>
+                <Y>14.82449</Y>
+                <Z>107.2517</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001484" class="Part">
+            <Properties>
+              <string name="Name">Coastal Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.45882353</R>
+                <G>0.61176471</G>
+                <B>0.47058824</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>12.719315355200305</X>
+                <Y>9</Y>
+                <Z>11.713004700457539</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>342.0344</X>
+                <Y>23.64898</Y>
+                <Z>107.2517</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+        <Item referent="RBX0001485" class="Model">
+          <Properties>
+            <string name="Name">OuterCliffVegetation</string>
+          </Properties>
+          <Item referent="RBX0001486" class="Part">
+            <Properties>
+              <string name="Name">Tree Trunk</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.52156863</R>
+                <G>0.41960784</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.8</X>
+                <Y>12.995210896932322</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>329.1005</X>
+                <Y>14.49761</Y>
+                <Z>132.8977</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>

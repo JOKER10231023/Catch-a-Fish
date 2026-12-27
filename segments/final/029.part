@@ -1,0 +1,1000 @@
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000646" class="Part">
+            <Properties>
+              <string name="Name">Bank Ridge</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>40</X>
+                <Y>8</Y>
+                <Z>600</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>238</X>
+                <Y>3</Y>
+                <Z>-2100</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000647" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>9</X>
+                <Y>14</Y>
+                <Z>18</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>213</X>
+                <Y>11</Y>
+                <Z>-2360</Z>
+                <R00>0.9563048</R00>
+                <R01>0</R01>
+                <R02>-0.2923717</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.2923717</R20>
+                <R21>0</R21>
+                <R22>0.9563048</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000648" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>21</X>
+                <Y>32</Y>
+                <Z>27</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>213</X>
+                <Y>20</Y>
+                <Z>-2308</Z>
+                <R00>0.9975641</R00>
+                <R01>0</R01>
+                <R02>0.06975647</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.06975647</R20>
+                <R21>0</R21>
+                <R22>0.9975641</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000649" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>21</X>
+                <Y>21</Y>
+                <Z>26</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>225</X>
+                <Y>14.5</Y>
+                <Z>-2256</Z>
+                <R00>0.9945219</R00>
+                <R01>0</R01>
+                <R02>0.1045285</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.1045285</R20>
+                <R21>0</R21>
+                <R22>0.9945219</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000650" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>23</X>
+                <Y>37</Y>
+                <Z>27</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>212</X>
+                <Y>22.5</Y>
+                <Z>-2204</Z>
+                <R00>0.9396926</R00>
+                <R01>0</R01>
+                <R02>0.3420201</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.3420201</R20>
+                <R21>0</R21>
+                <R22>0.9396926</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000651" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>15</X>
+                <Y>36</Y>
+                <Z>34</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>210</X>
+                <Y>22</Y>
+                <Z>-2152</Z>
+                <R00>0.9563048</R00>
+                <R01>0</R01>
+                <R02>-0.2923717</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.2923717</R20>
+                <R21>0</R21>
+                <R22>0.9563048</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000652" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>13</X>
+                <Y>12</Y>
+                <Z>22</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>223</X>
+                <Y>10</Y>
+                <Z>-2100</Z>
+                <R00>0.9510565</R00>
+                <R01>0</R01>
+                <R02>0.309017</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.309017</R20>
+                <R21>0</R21>
+                <R22>0.9510565</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000653" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>18</X>
+                <Y>20</Y>
+                <Z>18</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>206</X>
+                <Y>14</Y>
+                <Z>-2048</Z>
+                <R00>0.9816272</R00>
+                <R01>0</R01>
+                <R02>0.190809</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.190809</R20>
+                <R21>0</R21>
+                <R22>0.9816272</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000654" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>14</X>
+                <Y>23</Y>
+                <Z>25</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>199</X>
+                <Y>15.5</Y>
+                <Z>-1996</Z>
+                <R00>0.9396926</R00>
+                <R01>0</R01>
+                <R02>-0.3420201</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.3420201</R20>
+                <R21>0</R21>
+                <R22>0.9396926</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000655" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>22</X>
+                <Y>40</Y>
+                <Z>17</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>212</X>
+                <Y>24</Y>
+                <Z>-1944</Z>
+                <R00>0.9743701</R00>
+                <R01>0</R01>
+                <R02>0.2249511</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.2249511</R20>
+                <R21>0</R21>
+                <R22>0.9743701</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000656" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>17</X>
+                <Y>40</Y>
+                <Z>31</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>208</X>
+                <Y>24</Y>
+                <Z>-1892</Z>
+                <R00>0.9902681</R00>
+                <R01>0</R01>
+                <R02>0.1391731</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.1391731</R20>
+                <R21>0</R21>
+                <R22>0.9902681</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000657" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>19</X>
+                <Y>27</Y>
+                <Z>24</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>228</X>
+                <Y>17.5</Y>
+                <Z>-1840</Z>
+                <R00>0.9961947</R00>
+                <R01>0</R01>
+                <R02>-0.08715574</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.08715574</R20>
+                <R21>0</R21>
+                <R22>0.9961947</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000658" class="Part">
+            <Properties>
+              <string name="Name">Curved Root</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>5</X>
+                <Y>26.832815729997478</Y>
+                <Z>5</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-237</X>
+                <Y>12</Y>
+                <Z>-2108</Z>
+                <R00>-0.89442719</R00>
+                <R01>-0.2981424</R01>
+                <R02>0.33333333</R02>
+                <R10>0</R10>
+                <R11>0.74535599</R11>
+                <R12>0.66666667</R12>
+                <R20>-0.4472136</R20>
+                <R21>0.59628479</R21>
+                <R22>-0.66666667</R22>
+              </CoordinateFrame>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000659" class="Part">
+            <Properties>
+              <string name="Name">Curved Root</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>4</X>
+                <Y>32.0624390837628</Y>
+                <Z>4</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-235</X>
+                <Y>12</Y>
+                <Z>-2089</Z>
+                <R00>-0.87789557</R00>
+                <R01>0.37426972</R01>
+                <R02>0.29869975</R02>
+                <R10>0</R10>
+                <R11>-0.62378286</R11>
+                <R12>0.78159769</R12>
+                <R20>0.47885213</R20>
+                <R21>0.68616115</R21>
+                <R22>0.54761621</R22>
+              </CoordinateFrame>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000660" class="Part">
+            <Properties>
+              <string name="Name">Curved Root</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>5</X>
+                <Y>26.832815729997478</Y>
+                <Z>5</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-212</X>
+                <Y>12</Y>
+                <Z>-2108</Z>
+                <R00>-0.89442719</R00>
+                <R01>-0.2981424</R01>
+                <R02>0.33333333</R02>
+                <R10>0</R10>
+                <R11>0.74535599</R11>
+                <R12>0.66666667</R12>
+                <R20>-0.4472136</R20>
+                <R21>0.59628479</R21>
+                <R22>-0.66666667</R22>
+              </CoordinateFrame>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000661" class="Part">
+            <Properties>
+              <string name="Name">Curved Root</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>4</X>
+                <Y>32.0624390837628</Y>
+                <Z>4</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-210</X>
+                <Y>12</Y>
+                <Z>-2089</Z>
+                <R00>-0.87789557</R00>
+                <R01>0.37426972</R01>
+                <R02>0.29869975</R02>
+                <R10>0</R10>
+                <R11>-0.62378286</R11>
+                <R12>0.78159769</R12>
+                <R20>0.47885213</R20>
+                <R21>0.68616115</R21>
+                <R22>0.54761621</R22>
+              </CoordinateFrame>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000662" class="Part">
+            <Properties>
+              <string name="Name">Curved Root</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>5</X>
+                <Y>26.832815729997478</Y>
+                <Z>5</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-187</X>
+                <Y>12</Y>
+                <Z>-2108</Z>
+                <R00>-0.89442719</R00>
+                <R01>-0.2981424</R01>
+                <R02>0.33333333</R02>
+                <R10>0</R10>
+                <R11>0.74535599</R11>
+                <R12>0.66666667</R12>
+                <R20>-0.4472136</R20>
+                <R21>0.59628479</R21>
+                <R22>-0.66666667</R22>
+              </CoordinateFrame>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000663" class="Part">
+            <Properties>
+              <string name="Name">Curved Root</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38823529</R>
+                <G>0.49019608</G>
+                <B>0.32941176</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>4</X>
+                <Y>32.0624390837628</Y>
+                <Z>4</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-185</X>
+                <Y>12</Y>
+                <Z>-2089</Z>
+                <R00>-0.87789557</R00>
+                <R01>0.37426972</R01>
+                <R02>0.29869975</R02>
+                <R10>0</R10>
+                <R11>-0.62378286</R11>
+                <R12>0.78159769</R12>
+                <R20>0.47885213</R20>
+                <R21>0.68616115</R21>
+                <R22>0.54761621</R22>
+              </CoordinateFrame>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000664" class="Part">
+            <Properties>
+              <string name="Name">Mangrove Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.22352941</R>
+                <G>0.41568627</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>34</X>
+                <Y>24</Y>
+                <Z>34</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-230</X>
+                <Y>26</Y>
+                <Z>-2100</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000665" class="Part">
+            <Properties>
+              <string name="Name">Mangrove Canopy</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.22352941</R>
+                <G>0.41568627</G>
+                <B>0.32156863</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>34</X>
+                <Y>24</Y>
+                <Z>34</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-186</X>
+                <Y>26</Y>
+                <Z>-2100</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000666" class="Part">
+            <Properties>
+              <string name="Name">Zone Boundary Pylon</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1088</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.22352941</R>
+                <G>0.30980392</G>
+                <B>0.36078431</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>3</X>
+                <Y>16</Y>
+                <Z>3</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-158</X>
+                <Y>8</Y>
+                <Z>-1822</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000667" class="Part">
+            <Properties>
+              <string name="Name">Zone Color Flag</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.21960784</R>
+                <G>0.49019608</G>
+                <B>0.44313725</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>3</X>
+                <Y>8</Y>
+                <Z>14</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-158</X>
+                <Y>15</Y>
+                <Z>-1822</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000668" class="Part">
+            <Properties>
+              <string name="Name">Zone Boundary Pylon</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1088</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.22352941</R>
+                <G>0.30980392</G>
+                <B>0.36078431</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>3</X>
+                <Y>16</Y>
+                <Z>3</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>158</X>
+                <Y>8</Y>
+                <Z>-1822</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000669" class="Part">
+            <Properties>
+              <string name="Name">Zone Color Flag</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.21960784</R>
+                <G>0.49019608</G>
+                <B>0.44313725</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>3</X>
+                <Y>8</Y>
+                <Z>14</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>158</X>
+                <Y>15</Y>
+                <Z>-1822</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001710" class="Part">
+            <Properties>
+              <string name="Name">Bank Colored Outcrop</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69803922</R>
+                <G>0.77647059</G>
+                <B>0.57254902</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>10.81301375399179</X>
+                <Y>16.782546914881323</Y>
+                <Z>11.004689184135534</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-221.6618</X>
+                <Y>23.39127</Y>
+                <Z>-2345.459</Z>
+                <R00>0.9910492</R00>
+                <R01>0</R01>
+                <R02>0.1334972</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.1334972</R20>
+                <R21>0</R21>
+                <R22>0.9910492</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001711" class="Part">
+            <Properties>
+              <string name="Name">Bank Colored Outcrop</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.32549020</R>
+                <G>0.47450980</G>
+                <B>0.37647059</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>10.55569368634351</X>
+                <Y>21.754638589018615</Y>
+                <Z>11.080413001156016</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-208.4427</X>
+                <Y>25.87732</Y>
+                <Z>-2281.54</Z>
+                <R00>0.9987002</R00>
+                <R01>0</R01>
+                <R02>-0.05097023</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.05097023</R20>
+                <R21>0</R21>
+                <R22>0.9987002</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001712" class="Part">
+            <Properties>
+              <string name="Name">Bank Colored Outcrop</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69803922</R>
+                <G>0.77647059</G>
+                <B>0.57254902</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>6.666616173106536</X>
+                <Y>19.49667980257503</Y>
+                <Z>8.32697407190529</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-215.3335</X>
+                <Y>24.74834</Y>
+                <Z>-2226.486</Z>
+                <R00>0.9804102</R00>
+                <R01>0</R01>
+                <R02>0.1969668</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.1969668</R20>
+                <R21>0</R21>
+                <R22>0.9804102</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001713" class="Part">
+            <Properties>
+              <string name="Name">Bank Colored Outcrop</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.32549020</R>
+                <G>0.47450980</G>
+                <B>0.37647059</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>8.301392289481969</X>
+                <Y>15.999524977399837</Y>
+                <Z>10.03765084792078</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-205.756</X>
+                <Y>22.99976</Y>
+                <Z>-2161.014</Z>
+                <R00>0.9974723</R00>
+                <R01>0</R01>
+                <R02>0.07105625</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.07105625</R20>
+                <R21>0</R21>
+                <R22>0.9974723</R22>

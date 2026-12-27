@@ -1,0 +1,1000 @@
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.92156863</R>
+                <G>0.85490196</G>
+                <B>0.68627451</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1</X>
+                <Y>31</Y>
+                <Z>1</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-287</X>
+                <Y>23</Y>
+                <Z>181</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000377" class="Part">
+            <Properties>
+              <string name="Name">Banner Pole</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">512</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.92156863</R>
+                <G>0.85490196</G>
+                <B>0.68627451</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1</X>
+                <Y>31</Y>
+                <Z>1</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-245</X>
+                <Y>23</Y>
+                <Z>181</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+      </Item>
+      <Item referent="RBX0000010" class="Model">
+        <Properties>
+          <string name="Name">Landscape</string>
+        </Properties>
+        <Item referent="RBX0000378" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>34.624651737436146</X>
+              <Y>83.10341381934538</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-311.6013</X>
+              <Y>-38.55171</Y>
+              <Z>-10</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000379" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>37.624651737436146</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-321.036</X>
+              <Y>5</Y>
+              <Z>-10</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000380" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>36.836633739710955</X>
+              <Y>65.0264462969195</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-320.3371</X>
+              <Y>-29.51322</Y>
+              <Z>14</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000381" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>39.836633739710955</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-319.2763</X>
+              <Y>5</Y>
+              <Z>14</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000382" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>25.300025853969892</X>
+              <Y>88.26084051646257</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-312.2645</X>
+              <Y>-41.13042</Y>
+              <Z>38</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000383" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>28.300025853969892</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-318.0883</X>
+              <Y>5</Y>
+              <Z>38</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000384" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>38.52062260714297</X>
+              <Y>65.21145362125256</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-316.978</X>
+              <Y>-29.60573</Y>
+              <Z>62</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000385" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>41.52062260714297</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-322.2127</X>
+              <Y>5</Y>
+              <Z>62</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000386" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>35.94667100550473</X>
+              <Y>88.99596269564037</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-314.6376</X>
+              <Y>-41.49798</Y>
+              <Z>86</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000387" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>38.94667100550473</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-316.4247</X>
+              <Y>5</Y>
+              <Z>86</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000388" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>22.217863747554386</X>
+              <Y>93.77386208505212</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-311.358</X>
+              <Y>-43.88693</Y>
+              <Z>110</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000389" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>25.217863747554386</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-316.5725</X>
+              <Y>5</Y>
+              <Z>110</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000390" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>33.02399169596827</X>
+              <Y>70.8411076684548</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-320.2703</X>
+              <Y>-32.42055</Y>
+              <Z>134</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000391" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>36.02399169596827</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-316.4969</X>
+              <Y>5</Y>
+              <Z>134</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000392" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>31.436205793451396</X>
+              <Y>84.8316591996701</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-323.6177</X>
+              <Y>-39.41583</Y>
+              <Z>158</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000393" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>34.43620579345139</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-319.0806</X>
+              <Y>5</Y>
+              <Z>158</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000394" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>35.48939948025986</X>
+              <Y>72.36311443338566</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-311.9628</X>
+              <Y>-33.18156</Y>
+              <Z>182</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000395" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>38.48939948025986</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-315.2435</X>
+              <Y>5</Y>
+              <Z>182</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000396" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>25.063280435445144</X>
+              <Y>79.44500604743058</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-315.0944</X>
+              <Y>-36.7225</Y>
+              <Z>206</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000397" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>28.063280435445144</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-320.3494</X>
+              <Y>5</Y>
+              <Z>206</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000398" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>25.11236788003702</X>
+              <Y>93.91618218704076</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-311.4447</X>
+              <Y>-43.95809</Y>
+              <Z>230</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000399" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>28.11236788003702</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-322.8495</X>
+              <Y>5</Y>
+              <Z>230</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000400" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>28.234433814988307</X>
+              <Y>87.17103828257146</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-316.9629</X>
+              <Y>-40.58552</Y>
+              <Z>254</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000401" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>31.234433814988307</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>-318.8419</X>
+              <Y>5</Y>
+              <Z>254</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000402" class="Part">
+          <Properties>
+            <string name="Name">Outer Vertical Cliff</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">864</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.48627451</R>
+              <G>0.52941176</G>
+              <B>0.45882353</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>29.878330481825472</X>
+              <Y>72.5454001716909</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>322.4212</X>
+              <Y>-33.2727</Y>
+              <Z>-10</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="Locked">true</bool>
+          </Properties>
+        </Item>
+        <Item referent="RBX0000403" class="Part">
+          <Properties>
+            <string name="Name">Grass Cliff Crown</string>
+            <bool name="Anchored">true</bool>
+            <bool name="CanCollide">true</bool>
+            <bool name="CastShadow">true</bool>
+            <float name="Transparency">0</float>
+            <token name="Material">1280</token>
+            <token name="Shape">1</token>
+            <Color3 name="Color">
+              <R>0.45490196</R>
+              <G>0.60784314</G>
+              <B>0.41568627</B>
+            </Color3>
+            <Vector3 name="Size">
+              <X>32.87833048182547</X>
+              <Y>3</Y>
+              <Z>32</Z>
+            </Vector3>
+            <CoordinateFrame name="CFrame">
+              <X>316.5271</X>
+              <Y>5</Y>
+              <Z>-10</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>

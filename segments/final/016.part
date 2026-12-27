@@ -1,0 +1,1000 @@
+                <R02>-1</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>6.123234e-17</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001263" class="Part">
+            <Properties>
+              <string name="Name">Glass Top Fastener</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1088</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.78431373</R>
+                <G>0.84313725</G>
+                <B>0.83921569</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>0.9</X>
+                <Y>0.22</Y>
+                <Z>0.9</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-217.9</X>
+                <Y>21.12</Y>
+                <Z>110</Z>
+                <R00>6.123234e-17</R00>
+                <R01>0</R01>
+                <R02>-1</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>6.123234e-17</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001264" class="Part">
+            <Properties>
+              <string name="Name">Glass Top Fastener</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1088</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.78431373</R>
+                <G>0.84313725</G>
+                <B>0.83921569</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>0.9</X>
+                <Y>0.22</Y>
+                <Z>0.9</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-217.9</X>
+                <Y>21.12</Y>
+                <Z>115</Z>
+                <R00>6.123234e-17</R00>
+                <R01>0</R01>
+                <R02>-1</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>6.123234e-17</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001265" class="Part">
+            <Properties>
+              <string name="Name">Aquarium Rounded Stone</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">800</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.50980392</R>
+                <G>0.60784314</G>
+                <B>0.60784314</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>2.039868556133875</X>
+                <Y>1.3</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-226.9691</X>
+                <Y>9</Y>
+                <Z>86</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001266" class="Part">
+            <Properties>
+              <string name="Name">Aquarium Rounded Stone</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">800</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.50980392</R>
+                <G>0.60784314</G>
+                <B>0.60784314</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.765345275791522</X>
+                <Y>1.3</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-231.186</X>
+                <Y>9</Y>
+                <Z>91.5</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001267" class="Part">
+            <Properties>
+              <string name="Name">Aquarium Rounded Stone</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">800</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.50980392</R>
+                <G>0.60784314</G>
+                <B>0.60784314</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.5765570471684376</X>
+                <Y>1.3</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-226.2687</X>
+                <Y>9</Y>
+                <Z>97</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001268" class="Part">
+            <Properties>
+              <string name="Name">Aquarium Rounded Stone</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">800</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.50980392</R>
+                <G>0.60784314</G>
+                <B>0.60784314</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.6696672148900777</X>
+                <Y>1.3</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-224.9762</X>
+                <Y>9</Y>
+                <Z>102.5</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001269" class="Part">
+            <Properties>
+              <string name="Name">Aquarium Rounded Stone</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">800</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.50980392</R>
+                <G>0.60784314</G>
+                <B>0.60784314</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>2.190464854794481</X>
+                <Y>1.3</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-225.1189</X>
+                <Y>9</Y>
+                <Z>108</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001270" class="Part">
+            <Properties>
+              <string name="Name">Aquarium Rounded Stone</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">800</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.50980392</R>
+                <G>0.60784314</G>
+                <B>0.60784314</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>1.813442758277914</X>
+                <Y>1.3</Y>
+                <Z>1.8</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-227.4876</X>
+                <Y>9</Y>
+                <Z>113.5</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001271" class="Part">
+            <Properties>
+              <string name="Name">Aquatic Plant Stem</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <token name="Material">272</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.23529412</R>
+                <G>0.58823529</G>
+                <B>0.53333333</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>0.38</X>
+                <Y>4.804269804622517</Y>
+                <Z>0.38</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-233.82884</X>
+                <Y>11.2</Y>
+                <Z>87</Z>
+                <R00>-0</R00>
+                <R01>-0.042151088</R01>
+                <R02>0.99911125</R02>
+                <R10>0</R10>
+                <R11>0.99911125</R11>
+                <R12>0.042151088</R12>
+                <R20>-1</R20>
+                <R21>0</R21>
+                <R22>0</R22>
+              </CoordinateFrame>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001272" class="Part">
+            <Properties>
+              <string name="Name">Aquatic Plant Tip</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.32156863</R>
+                <G>0.71372549</G>
+                <B>0.64313725</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>2.8</X>
+                <Y>3.4</Y>
+                <Z>1.3</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-233.7276</X>
+                <Y>13.8</Y>
+                <Z>87</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001273" class="Part">
+            <Properties>
+              <string name="Name">Aquatic Plant Stem</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <token name="Material">272</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.23529412</R>
+                <G>0.58823529</G>
+                <B>0.53333333</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>0.38</X>
+                <Y>4.928013112485547</Y>
+                <Z>0.38</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-232.44934</X>
+                <Y>11.2</Y>
+                <Z>93.4</Z>
+                <R00>-0</R00>
+                <R01>-0.22644746</R01>
+                <R02>0.97402338</R02>
+                <R10>0</R10>
+                <R11>0.97402338</R11>
+                <R12>0.22644746</R12>
+                <R20>-1</R20>
+                <R21>0</R21>
+                <R22>0</R22>
+              </CoordinateFrame>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001274" class="Part">
+            <Properties>
+              <string name="Name">Aquatic Plant Tip</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.32156863</R>
+                <G>0.71372549</G>
+                <B>0.64313725</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>2.8</X>
+                <Y>3.4</Y>
+                <Z>1.3</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-231.8914</X>
+                <Y>13.8</Y>
+                <Z>93.4</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001275" class="Part">
+            <Properties>
+              <string name="Name">Aquatic Plant Stem</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <token name="Material">272</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.23529412</R>
+                <G>0.58823529</G>
+                <B>0.53333333</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>0.38</X>
+                <Y>4.809820320668554</Y>
+                <Z>0.38</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-231.72634</X>
+                <Y>11.2</Y>
+                <Z>99.8</Z>
+                <R00>-0</R00>
+                <R01>-0.06386922</R01>
+                <R02>0.99795828</R02>
+                <R10>0</R10>
+                <R11>0.99795828</R11>
+                <R12>0.06386922</R12>
+                <R20>-1</R20>
+                <R21>0</R21>
+                <R22>0</R22>
+              </CoordinateFrame>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001276" class="Part">
+            <Properties>
+              <string name="Name">Aquatic Plant Tip</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.32156863</R>
+                <G>0.71372549</G>
+                <B>0.64313725</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>2.8</X>
+                <Y>3.4</Y>
+                <Z>1.3</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-231.5727</X>
+                <Y>13.8</Y>
+                <Z>99.8</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001277" class="Part">
+            <Properties>
+              <string name="Name">Aquatic Plant Stem</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <token name="Material">272</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.23529412</R>
+                <G>0.58823529</G>
+                <B>0.53333333</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>0.38</X>
+                <Y>4.922512937938374</Y>
+                <Z>0.38</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-232.33846</X>
+                <Y>11.2</Y>
+                <Z>106.2</Z>
+                <R00>-0</R00>
+                <R01>0.22171413</R01>
+                <R02>-0.97511171</R02>
+                <R10>0</R10>
+                <R11>0.97511171</R11>
+                <R12>0.22171413</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>-0</R22>
+              </CoordinateFrame>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001278" class="Part">
+            <Properties>
+              <string name="Name">Aquatic Plant Tip</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.32156863</R>
+                <G>0.71372549</G>
+                <B>0.64313725</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>2.8</X>
+                <Y>3.4</Y>
+                <Z>1.3</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-232.8842</X>
+                <Y>13.8</Y>
+                <Z>106.2</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001279" class="Part">
+            <Properties>
+              <string name="Name">Aquatic Plant Stem</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <token name="Material">272</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.23529412</R>
+                <G>0.58823529</G>
+                <B>0.53333333</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>0.38</X>
+                <Y>4.90360774605747</Y>
+                <Z>0.38</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-232.07799</X>
+                <Y>11.2</Y>
+                <Z>112.6</Z>
+                <R00>-0</R00>
+                <R01>0.2044782</R01>
+                <R02>-0.97887112</R02>
+                <R10>0</R10>
+                <R11>0.97887112</R11>
+                <R12>0.2044782</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>-0</R22>
+              </CoordinateFrame>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001280" class="Part">
+            <Properties>
+              <string name="Name">Aquatic Plant Tip</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.32156863</R>
+                <G>0.71372549</G>
+                <B>0.64313725</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>2.8</X>
+                <Y>3.4</Y>
+                <Z>1.3</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-232.5793</X>
+                <Y>13.8</Y>
+                <Z>112.6</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001281" class="Part">
+            <Properties>
+              <string name="Name">Ownership Plaque Inset</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1088</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.53725490</R>
+                <G>0.70588235</G>
+                <B>0.65490196</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>14</X>
+                <Y>4</Y>
+                <Z>0.12</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-207.1</X>
+                <Y>13</Y>
+                <Z>126</Z>
+                <R00>6.123234e-17</R00>
+                <R01>0</R01>
+                <R02>-1</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>6.123234e-17</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001282" class="Part">
+            <Properties>
+              <string name="Name">Aquarium Viewing Floor</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">816</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.69803922</R>
+                <G>0.79607843</G>
+                <B>0.75686275</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>29</X>
+                <Y>0.08</Y>
+                <Z>7</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-209</X>
+                <Y>4.27</Y>
+                <Z>100</Z>
+                <R00>6.123234e-17</R00>
+                <R01>0</R01>
+                <R02>-1</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>6.123234e-17</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001283" class="Part">
+            <Properties>
+              <string name="Name">Viewing Floor Border</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1088</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.32941176</R>
+                <G>0.54901961</G>
+                <B>0.54117647</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>30</X>
+                <Y>0.2</Y>
+                <Z>0.5</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-205</X>
+                <Y>4.34</Y>
+                <Z>100</Z>
+                <R00>6.123234e-17</R00>
+                <R01>0</R01>
+                <R02>-1</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>6.123234e-17</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001284" class="Part">
+            <Properties>
+              <string name="Name">Training Floor Strip</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">272</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.64705882</R>
+                <G>0.75686275</G>
+                <B>0.70980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>3</X>
+                <Y>0.12</Y>
+                <Z>12</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-273</X>
+                <Y>4.25</Y>
+                <Z>66</Z>
+                <R00>6.123234e-17</R00>
+                <R01>0</R01>
+                <R02>-1</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>6.123234e-17</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001285" class="Part">
+            <Properties>
+              <string name="Name">Training Floor Strip</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">272</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.64705882</R>
+                <G>0.75686275</G>
+                <B>0.70980392</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>3</X>
+                <Y>0.12</Y>
+                <Z>12</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-273</X>
+                <Y>4.25</Y>
+                <Z>80</Z>
+                <R00>6.123234e-17</R00>
+                <R01>0</R01>
+                <R02>-1</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>6.123234e-17</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001286" class="Part">
+            <Properties>
+              <string name="Name">Gym Safety Weight Pad</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">272</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.47058824</R>
+                <G>0.53725490</G>
+                <B>0.54117647</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>3</X>
+                <Y>0.12</Y>
+                <Z>10</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-266</X>
+                <Y>4.25</Y>
+                <Z>60</Z>
+                <R00>6.123234e-17</R00>
+                <R01>0</R01>
+                <R02>-1</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>6.123234e-17</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001287" class="Part">
+            <Properties>
+              <string name="Name">Gym Safety Weight Pad</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">272</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.47058824</R>
+                <G>0.53725490</G>
+                <B>0.54117647</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>3</X>
+                <Y>0.12</Y>
+                <Z>10</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-266</X>
+                <Y>4.25</Y>
+                <Z>86</Z>
+                <R00>6.123234e-17</R00>
+                <R01>0</R01>
+                <R02>-1</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>1</R20>
+                <R21>0</R21>
+                <R22>6.123234e-17</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001288" class="Part">
+            <Properties>
+              <string name="Name">Entry Shrub</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.31372549</R>
+                <G>0.55294118</G>
+                <B>0.41960784</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>5</X>
+                <Y>5</Y>
+                <Z>5</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-244</X>
+                <Y>7</Y>
+                <Z>61</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001289" class="Part">
+            <Properties>
+              <string name="Name">Entry Shrub</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.31372549</R>
+                <G>0.55294118</G>
+                <B>0.41960784</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>5</X>
+                <Y>5</Y>
+                <Z>5</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-267</X>
+                <Y>7</Y>
+                <Z>61</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001290" class="Part">
+            <Properties>
+              <string name="Name">Entry Shrub</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">1280</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.31372549</R>
+                <G>0.55294118</G>
+                <B>0.41960784</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>5</X>
+                <Y>5</Y>
+                <Z>5</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-244</X>
+                <Y>7</Y>
+                <Z>139</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>

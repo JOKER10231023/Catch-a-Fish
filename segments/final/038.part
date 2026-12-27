@@ -1,0 +1,1000 @@
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001830" class="Part">
+            <Properties>
+              <string name="Name">Floating Glow</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.74117647</R>
+                <G>0.66666667</G>
+                <B>0.97647059</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>4</X>
+                <Y>4</Y>
+                <Z>4</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-223.6859</X>
+                <Y>43.62761</Y>
+                <Z>-3947.076</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0001831" class="Part">
+            <Properties>
+              <string name="Name">Floating Glow</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">288</token>
+              <token name="Shape">0</token>
+              <Color3 name="Color">
+                <R>0.74117647</R>
+                <G>0.66666667</G>
+                <B>0.97647059</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>4</X>
+                <Y>4</Y>
+                <Z>4</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>227.1683</X>
+                <Y>49.56785</Y>
+                <Z>-3731.763</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+        <Item class="Part" referent="RBX0003633"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>8.8054619</X><Y>11.48042</Y><Z>15.519292</Z></Vector3><CoordinateFrame name="CFrame"><X>-264.041957</X><Y>13.3625598</Y><Z>-4154.56148</Z><R00>0.962074993</R00><R01>0</R01><R02>-0.272785094</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.272785094</R20><R21>0</R21><R22>0.962074993</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003634"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>7.345567</X><Y>21.820077</Y><Z>13.099823</Z></Vector3><CoordinateFrame name="CFrame"><X>-247.812922</X><Y>17.2916293</Y><Z>-4115.98191</Z><R00>0.978007695</R00><R01>0</R01><R02>0.208568812</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.208568812</R20><R21>0</R21><R22>0.978007695</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003635"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>15.673901</X><Y>20.510056</Y><Z>13.516321</Z></Vector3><CoordinateFrame name="CFrame"><X>-256.470092</X><Y>16.7938212</Y><Z>-4068.06191</Z><R00>0.998106558</R00><R01>0</R01><R02>-0.0615085275</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.0615085275</R20><R21>0</R21><R22>0.998106558</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003636"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>15.828442</X><Y>28.453147</Y><Z>13.168153</Z></Vector3><CoordinateFrame name="CFrame"><X>-263.751227</X><Y>19.8121959</Y><Z>-4024.09076</Z><R00>0.999773283</R00><R01>0</R01><R02>-0.0212928044</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.0212928044</R20><R21>0</R21><R22>0.999773283</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003637"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>8.7979171</X><Y>28.547528</Y><Z>20.717176</Z></Vector3><CoordinateFrame name="CFrame"><X>-277.331916</X><Y>19.8480608</Y><Z>-3978.51118</Z><R00>0.966021419</R00><R01>0</R01><R02>0.258462026</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.258462026</R20><R21>0</R21><R22>0.966021419</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003638"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>10.89238</X><Y>13.519429</Y><Z>14.958096</Z></Vector3><CoordinateFrame name="CFrame"><X>-268.600209</X><Y>14.137383</Y><Z>-3923.00698</Z><R00>0.996236838</R00><R01>0</R01><R02>-0.0866727366</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.0866727366</R20><R21>0</R21><R22>0.996236838</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003639"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>9.0793506</X><Y>21.415664</Y><Z>15.102037</Z></Vector3><CoordinateFrame name="CFrame"><X>-278.477265</X><Y>17.1379522</Y><Z>-3883.12613</Z><R00>0.958936492</R00><R01>0</R01><R02>0.28362088</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.28362088</R20><R21>0</R21><R22>0.958936492</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003640"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>10.683173</X><Y>24.53057</Y><Z>14.990903</Z></Vector3><CoordinateFrame name="CFrame"><X>-277.616219</X><Y>18.3216168</Y><Z>-3837.02641</Z><R00>0.953503526</R00><R01>0</R01><R02>0.301381862</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.301381862</R20><R21>0</R21><R22>0.953503526</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003641"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>9.9241402</X><Y>26.309066</Y><Z>19.486596</Z></Vector3><CoordinateFrame name="CFrame"><X>-250.955752</X><Y>18.9974452</Y><Z>-3792.978</Z><R00>0.98354568</R00><R01>0</R01><R02>0.18065961</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.18065961</R20><R21>0</R21><R22>0.98354568</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003642"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>16.389535</X><Y>19.172862</Y><Z>13.831056</Z></Vector3><CoordinateFrame name="CFrame"><X>-277.238276</X><Y>16.2856876</Y><Z>-3733.34073</Z><R00>0.943149538</R00><R01>0</R01><R02>-0.332368694</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.332368694</R20><R21>0</R21><R22>0.943149538</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003643"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>11.441014</X><Y>23.093573</Y><Z>23.124927</Z></Vector3><CoordinateFrame name="CFrame"><X>-262.190097</X><Y>17.7755578</Y><Z>-3690.16801</Z><R00>0.979785364</R00><R01>0</R01><R02>-0.200051594</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.200051594</R20><R21>0</R21><R22>0.979785364</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003644"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>15.907187</X><Y>14.540998</Y><Z>16.157908</Z></Vector3><CoordinateFrame name="CFrame"><X>-270.96266</X><Y>14.5255792</Y><Z>-3653.49609</Z><R00>0.981703507</R00><R01>0</R01><R02>-0.190415924</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.190415924</R20><R21>0</R21><R22>0.981703507</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003645"><Properties><string name="Name">Coastal Morphology</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">864</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>20.802903</X><Y>23.33302</Y><Z>30</Z></Vector3><CoordinateFrame name="CFrame"><X>-267</X><Y>16.3332081</Y><Z>-4105</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003646"><Properties><string name="Name">Coastal Morphology</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">864</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>27.505642</X><Y>17.189009</Y><Z>30</Z></Vector3><CoordinateFrame name="CFrame"><X>-267</X><Y>13.8756037</Y><Z>-3965</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003647"><Properties><string name="Name">Coastal Morphology</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">864</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>22.992809</X><Y>20.868932</Y><Z>30</Z></Vector3><CoordinateFrame name="CFrame"><X>-267</X><Y>15.3475728</Y><Z>-3825</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003648"><Properties><string name="Name">Coastal Morphology</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">864</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>29.911491</X><Y>16.9679</Y><Z>30</Z></Vector3><CoordinateFrame name="CFrame"><X>-267</X><Y>13.78716</Y><Z>-3685</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003649"><Properties><string name="Name">Readable Sea Zone Post</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">1088</token><Color3 name="Color"><R>0.14901961</R><G>0.24705882</G><B>0.29803922</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>18</X><Y>9</Y><Z>1.2</Z></Vector3><CoordinateFrame name="CFrame"><X>-167</X><Y>16</Y><Z>-3654</Z><R00>6.123234e-17</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>6.123234e-17</R22></CoordinateFrame><bool name="Locked">true</bool></Properties><Item class="SurfaceGui" referent="RBX0003650"><Properties><string name="Name">Map Signage Surface</string><token name="Face">5</token><bool name="AlwaysOnTop">true</bool><bool name="Enabled">true</bool><float name="PixelsPerStud">36</float></Properties><Item class="TextLabel" referent="RBX0003651"><Properties><string name="Name">Main Title</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0.57</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>0.1</YS><YO>0</YO></UDim2><string name="Text">07</string><Color3 name="TextColor3"><R>1.00000000</R><G>0.96078431</G><B>0.84313725</B></Color3><Color3 name="TextStrokeColor3"><R>0.07843137</R><G>0.15686275</G><B>0.20000000</B></Color3><float name="TextStrokeTransparency">.35</float><float name="BackgroundTransparency">1</float><bool name="TextScaled">true</bool><bool name="TextWrapped">true</bool><token name="Font">3</token><bool name="Visible">true</bool><int name="BorderSizePixel">0</int><int name="ZIndex">1</int></Properties></Item><Item class="TextLabel" referent="RBX0003652"><Properties><string name="Name">Subtitle</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0.2</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>0.68</YS><YO>0</YO></UDim2><string name="Text">JELLYFISH NIGHT</string><Color3 name="TextColor3"><R>0.86666667</R><G>0.90980392</G><B>0.86274510</B></Color3><Color3 name="TextStrokeColor3"><R>0.07843137</R><G>0.15686275</G><B>0.20000000</B></Color3><float name="TextStrokeTransparency">.35</float><float name="BackgroundTransparency">1</float><bool name="TextScaled">true</bool><bool name="TextWrapped">true</bool><token name="Font">3</token><bool name="Visible">true</bool><int name="BorderSizePixel">0</int><int name="ZIndex">1</int></Properties></Item></Item></Item><Item class="Part" referent="RBX0003653"><Properties><string name="Name">Marine Wayfinding Mast</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>3.3</X><Y>25</Y><Z>3.3</Z></Vector3><CoordinateFrame name="CFrame"><X>-192</X><Y>19</Y><Z>-3656</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003654"><Properties><string name="Name">Marine Wayfinding Mast</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>3.3</X><Y>27.6</Y><Z>3.3</Z></Vector3><CoordinateFrame name="CFrame"><X>-206</X><Y>20.3</Y><Z>-3656</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003655"><Properties><string name="Name">Marine Wayfinding Mast</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>3.3</X><Y>30.2</Y><Z>3.3</Z></Vector3><CoordinateFrame name="CFrame"><X>-220</X><Y>21.6</Y><Z>-3656</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003656"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>13.273982</X><Y>28.77152</Y><Z>20.870431</Z></Vector3><CoordinateFrame name="CFrame"><X>252.596225</X><Y>19.9331775</Y><Z>-4148.60457</Z><R00>0.920892755</R00><R01>0</R01><R02>0.389816026</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.389816026</R20><R21>0</R21><R22>0.920892755</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003657"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>14.953181</X><Y>8.9433438</Y><Z>12.709182</Z></Vector3><CoordinateFrame name="CFrame"><X>262.402883</X><Y>12.3984706</Y><Z>-4103.52192</Z><R00>0.982290169</R00><R01>0</R01><R02>-0.187366014</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.187366014</R20><R21>0</R21><R22>0.982290169</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003658"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>13.337442</X><Y>17.487429</Y><Z>17.889029</Z></Vector3><CoordinateFrame name="CFrame"><X>278.698641</X><Y>15.645223</Y><Z>-4056.00677</Z><R00>0.992958478</R00><R01>0</R01><R02>0.118462908</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.118462908</R20><R21>0</R21><R22>0.992958478</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003659"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>10.15737</X><Y>12.919697</Y><Z>19.505627</Z></Vector3><CoordinateFrame name="CFrame"><X>267.886723</X><Y>13.9094849</Y><Z>-4012.71954</Z><R00>0.92430148</R00><R01>0</R01><R02>0.381663167</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.381663167</R20><R21>0</R21><R22>0.92430148</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003660"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>13.562882</X><Y>25.130617</Y><Z>14.528729</Z></Vector3><CoordinateFrame name="CFrame"><X>256.165081</X><Y>18.5496344</Y><Z>-3970.99676</Z><R00>0.955250282</R00><R01>0</R01><R02>0.295798747</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.295798747</R20><R21>0</R21><R22>0.955250282</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003661"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>16.592415</X><Y>20.33597</Y><Z>18.728748</Z></Vector3><CoordinateFrame name="CFrame"><X>268.754399</X><Y>16.7276688</Y><Z>-3919.61822</Z><R00>0.915300802</R00><R01>0</R01><R02>-0.402770954</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.402770954</R20><R21>0</R21><R22>0.915300802</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003662"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>17.225094</X><Y>25.645327</Y><Z>17.700485</Z></Vector3><CoordinateFrame name="CFrame"><X>254.793627</X><Y>18.7452243</Y><Z>-3883.84406</Z><R00>0.996871098</R00><R01>0</R01><R02>-0.0790443751</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.0790443751</R20><R21>0</R21><R22>0.996871098</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003663"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>13.059907</X><Y>21.340272</Y><Z>13.497481</Z></Vector3><CoordinateFrame name="CFrame"><X>275.286931</X><Y>17.1093032</Y><Z>-3826.59112</Z><R00>0.916478394</R00><R01>0</R01><R02>-0.400084183</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.400084183</R20><R21>0</R21><R22>0.916478394</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003664"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>9.286193</X><Y>12.245753</Y><Z>23.698761</Z></Vector3><CoordinateFrame name="CFrame"><X>264.906454</X><Y>13.653386</Y><Z>-3792.02128</Z><R00>0.91898563</R00><R01>0</R01><R02>-0.394291024</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.394291024</R20><R21>0</R21><R22>0.91898563</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003665"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>7.4961708</X><Y>28.884237</Y><Z>20.358196</Z></Vector3><CoordinateFrame name="CFrame"><X>276.338948</X><Y>19.9760102</Y><Z>-3742.6654</Z><R00>0.998587996</R00><R01>0</R01><R02>-0.0531226331</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.0531226331</R20><R21>0</R21><R22>0.998587996</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003666"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>9.5734438</X><Y>14.556966</Y><Z>15.840285</Z></Vector3><CoordinateFrame name="CFrame"><X>256.804825</X><Y>14.5316472</Y><Z>-3694.93461</Z><R00>0.953276596</R00><R01>0</R01><R02>-0.302098878</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.302098878</R20><R21>0</R21><R22>0.953276596</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003667"><Properties><string name="Name">Stratified Bank Accent</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>17.522015</X><Y>25.552112</Y><Z>14.499628</Z></Vector3><CoordinateFrame name="CFrame"><X>270.961636</X><Y>18.7098026</Y><Z>-3645.53908</Z><R00>0.92650303</R00><R01>0</R01><R02>-0.376287305</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.376287305</R20><R21>0</R21><R22>0.92650303</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003668"><Properties><string name="Name">Coastal Morphology</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">864</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>29.421638</X><Y>15.010473</Y><Z>30</Z></Vector3><CoordinateFrame name="CFrame"><X>267</X><Y>13.0041891</Y><Z>-4105</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003669"><Properties><string name="Name">Coastal Morphology</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">864</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>24.368248</X><Y>22.818751</Y><Z>30</Z></Vector3><CoordinateFrame name="CFrame"><X>267</X><Y>16.1275003</Y><Z>-3965</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003670"><Properties><string name="Name">Coastal Morphology</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">864</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>23.443385</X><Y>19.046592</Y><Z>30</Z></Vector3><CoordinateFrame name="CFrame"><X>267</X><Y>14.6186367</Y><Z>-3825</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003671"><Properties><string name="Name">Coastal Morphology</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">864</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>35.41752</X><Y>19.924655</Y><Z>30</Z></Vector3><CoordinateFrame name="CFrame"><X>267</X><Y>14.9698621</Y><Z>-3685</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003672"><Properties><string name="Name">Readable Sea Zone Post</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">1088</token><Color3 name="Color"><R>0.14901961</R><G>0.24705882</G><B>0.29803922</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>18</X><Y>9</Y><Z>1.2</Z></Vector3><CoordinateFrame name="CFrame"><X>167</X><Y>16</Y><Z>-3654</Z><R00>6.123234e-17</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>6.123234e-17</R22></CoordinateFrame><bool name="Locked">true</bool></Properties><Item class="SurfaceGui" referent="RBX0003673"><Properties><string name="Name">Map Signage Surface</string><token name="Face">5</token><bool name="AlwaysOnTop">true</bool><bool name="Enabled">true</bool><float name="PixelsPerStud">36</float></Properties><Item class="TextLabel" referent="RBX0003674"><Properties><string name="Name">Main Title</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0.57</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>0.1</YS><YO>0</YO></UDim2><string name="Text">07</string><Color3 name="TextColor3"><R>1.00000000</R><G>0.96078431</G><B>0.84313725</B></Color3><Color3 name="TextStrokeColor3"><R>0.07843137</R><G>0.15686275</G><B>0.20000000</B></Color3><float name="TextStrokeTransparency">.35</float><float name="BackgroundTransparency">1</float><bool name="TextScaled">true</bool><bool name="TextWrapped">true</bool><token name="Font">3</token><bool name="Visible">true</bool><int name="BorderSizePixel">0</int><int name="ZIndex">1</int></Properties></Item><Item class="TextLabel" referent="RBX0003675"><Properties><string name="Name">Subtitle</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0.2</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>0.68</YS><YO>0</YO></UDim2><string name="Text">JELLYFISH NIGHT</string><Color3 name="TextColor3"><R>0.86666667</R><G>0.90980392</G><B>0.86274510</B></Color3><Color3 name="TextStrokeColor3"><R>0.07843137</R><G>0.15686275</G><B>0.20000000</B></Color3><float name="TextStrokeTransparency">.35</float><float name="BackgroundTransparency">1</float><bool name="TextScaled">true</bool><bool name="TextWrapped">true</bool><token name="Font">3</token><bool name="Visible">true</bool><int name="BorderSizePixel">0</int><int name="ZIndex">1</int></Properties></Item></Item></Item><Item class="Part" referent="RBX0003676"><Properties><string name="Name">Marine Wayfinding Mast</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>3.3</X><Y>25</Y><Z>3.3</Z></Vector3><CoordinateFrame name="CFrame"><X>192</X><Y>19</Y><Z>-3656</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003677"><Properties><string name="Name">Marine Wayfinding Mast</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>3.3</X><Y>27.6</Y><Z>3.3</Z></Vector3><CoordinateFrame name="CFrame"><X>206</X><Y>20.3</Y><Z>-3656</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003678"><Properties><string name="Name">Marine Wayfinding Mast</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0</float><token name="Material">800</token><Color3 name="Color"><R>0.61176471</R><G>0.51372549</G><B>0.83921569</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>3.3</X><Y>30.2</Y><Z>3.3</Z></Vector3><CoordinateFrame name="CFrame"><X>220</X><Y>21.6</Y><Z>-3656</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003679"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>8.630845</X><Y>0.045</Y><Z>18.735651</Z></Vector3><CoordinateFrame name="CFrame"><X>-118.356012</X><Y>0.025</Y><Z>-4165.10542</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003680"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>13.55572</X><Y>0.045</Y><Z>14.734982</Z></Vector3><CoordinateFrame name="CFrame"><X>-130.939607</X><Y>0.025</Y><Z>-4128.0392</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003681"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>11.674069</X><Y>0.045</Y><Z>14.164175</Z></Vector3><CoordinateFrame name="CFrame"><X>-128.06549</X><Y>0.025</Y><Z>-4088.39509</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003682"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>8.9431691</X><Y>0.045</Y><Z>15.871793</Z></Vector3><CoordinateFrame name="CFrame"><X>-117.857084</X><Y>0.025</Y><Z>-4052.39835</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003683"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>8.8413088</X><Y>0.045</Y><Z>14.495948</Z></Vector3><CoordinateFrame name="CFrame"><X>-118.560174</X><Y>0.025</Y><Z>-3999.65765</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003684"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>10.196853</X><Y>0.045</Y><Z>20.381097</Z></Vector3><CoordinateFrame name="CFrame"><X>-118.941795</X><Y>0.025</Y><Z>-3976.91632</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003685"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>7.5942704</X><Y>0.045</Y><Z>23.778577</Z></Vector3><CoordinateFrame name="CFrame"><X>-115.258136</X><Y>0.025</Y><Z>-3933.12615</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003686"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>11.614358</X><Y>0.045</Y><Z>13.744074</Z></Vector3><CoordinateFrame name="CFrame"><X>-133.40218</X><Y>0.025</Y><Z>-3897.01345</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003687"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>8.4764432</X><Y>0.045</Y><Z>21.230438</Z></Vector3><CoordinateFrame name="CFrame"><X>-118.005386</X><Y>0.025</Y><Z>-3850.98141</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003688"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>6.0174749</X><Y>0.045</Y><Z>15.196181</Z></Vector3><CoordinateFrame name="CFrame"><X>-116.522897</X><Y>0.025</Y><Z>-3813.85789</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003689"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>7.4664852</X><Y>0.045</Y><Z>16.455652</Z></Vector3><CoordinateFrame name="CFrame"><X>-118.702636</X><Y>0.025</Y><Z>-3771.78385</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003690"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>6.5493371</X><Y>0.045</Y><Z>19.348147</Z></Vector3><CoordinateFrame name="CFrame"><X>-135.024703</X><Y>0.025</Y><Z>-3739.97782</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003691"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>11.147772</X><Y>0.045</Y><Z>15.768696</Z></Vector3><CoordinateFrame name="CFrame"><X>-128.947891</X><Y>0.025</Y><Z>-3704.25899</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003692"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>7.5733999</X><Y>0.045</Y><Z>18.372103</Z></Vector3><CoordinateFrame name="CFrame"><X>-119.326853</X><Y>0.025</Y><Z>-3653.6363</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003693"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>13.288494</X><Y>0.045</Y><Z>21.781513</Z></Vector3><CoordinateFrame name="CFrame"><X>119.651423</X><Y>0.025</Y><Z>-4158.699</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003694"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>8.3272595</X><Y>0.045</Y><Z>14.738033</Z></Vector3><CoordinateFrame name="CFrame"><X>136.181712</X><Y>0.025</Y><Z>-4128.26872</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003695"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>10.472253</X><Y>0.045</Y><Z>17.500304</Z></Vector3><CoordinateFrame name="CFrame"><X>126.303356</X><Y>0.025</Y><Z>-4081.53054</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003696"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>10.878871</X><Y>0.045</Y><Z>21.228611</Z></Vector3><CoordinateFrame name="CFrame"><X>122.612223</X><Y>0.025</Y><Z>-4049.20228</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003697"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>8.0564791</X><Y>0.045</Y><Z>17.437472</Z></Vector3><CoordinateFrame name="CFrame"><X>123.168575</X><Y>0.025</Y><Z>-4015.42778</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003698"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>6.8601658</X><Y>0.045</Y><Z>23.967064</Z></Vector3><CoordinateFrame name="CFrame"><X>119.68038</X><Y>0.025</Y><Z>-3972.63871</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003699"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>10.653206</X><Y>0.045</Y><Z>16.809679</Z></Vector3><CoordinateFrame name="CFrame"><X>128.117981</X><Y>0.025</Y><Z>-3933.08859</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003700"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>13.189308</X><Y>0.045</Y><Z>23.053762</Z></Vector3><CoordinateFrame name="CFrame"><X>132.951631</X><Y>0.025</Y><Z>-3887.73994</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003701"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>8.4095269</X><Y>0.045</Y><Z>19.768196</Z></Vector3><CoordinateFrame name="CFrame"><X>133.572541</X><Y>0.025</Y><Z>-3843.61345</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003702"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>8.6566734</X><Y>0.045</Y><Z>19.767936</Z></Vector3><CoordinateFrame name="CFrame"><X>127.960706</X><Y>0.025</Y><Z>-3818.50015</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003703"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>7.2172384</X><Y>0.045</Y><Z>16.609939</Z></Vector3><CoordinateFrame name="CFrame"><X>133.859743</X><Y>0.025</Y><Z>-3774.77007</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003704"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>7.580178</X><Y>0.045</Y><Z>19.164185</Z></Vector3><CoordinateFrame name="CFrame"><X>127.045694</X><Y>0.025</Y><Z>-3732.08378</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003705"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>9.8387348</X><Y>0.045</Y><Z>17.818127</Z></Vector3><CoordinateFrame name="CFrame"><X>125.740465</X><Y>0.025</Y><Z>-3698.95205</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003706"><Properties><string name="Name">Quiet Tidal Sheen</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.87</float><token name="Material">1568</token><Color3 name="Color"><R>0.83137255</R><G>0.69411765</G><B>0.92549020</B></Color3><token name="Shape">1</token><Vector3 name="Size"><X>11.565676</X><Y>0.045</Y><Z>23.273766</Z></Vector3><CoordinateFrame name="CFrame"><X>125.561163</X><Y>0.025</Y><Z>-3658.08235</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Model" referent="RBX0003707"><Properties><string name="Name">Final Theme Artwork — 07</string></Properties><Item class="Part" referent="RBX0003708"><Properties><string name="Name">Jelly Stem</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">1088</token><token name="Shape">1</token><Color3 name="Color"><R>0.47450980</R><G>0.50588235</G><B>0.70980392</B></Color3><Vector3 name="Size"><X>0.9</X><Y>39.648949</Y><Z>0.9</Z></Vector3><CoordinateFrame name="CFrame"><X>173.304946</X><Y>24.8244744</Y><Z>-3963.0336</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003709"><Properties><string name="Name">Jelly Glowing Bell</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.21</float><token name="Material">288</token><Color3 name="Color"><R>0.67450980</R><G>0.55294118</G><B>0.87843137</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>17.637052</X><Y>8.7655735</Y><Z>17.717681</Z></Vector3><CoordinateFrame name="CFrame"><X>173.304946</X><Y>44.6489488</Y><Z>-3963.0336</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003710"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>14.983173</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>170.804946</X><Y>35.1740662</Y><Z>-3963.0336</Z><R00>0</R00><R01>-0.0667415365</R01><R02>-0.997770298</R02><R10>-0</R10><R11>-0.997770298</R11><R12>0.0667415365</R12><R20>-1</R20><R21>0</R21><R22>-0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003711"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>13.703169</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>173.304946</X><Y>35.7973643</Y><Z>-3963.0336</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>-1</R11><R12>-0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003712"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>7.2875864</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>175.804946</X><Y>39.0396235</Y><Z>-3963.0336</Z><R00>0</R00><R01>0.137219642</R01><R02>-0.990540645</R02><R10>-0</R10><R11>-0.990540645</R11><R12>-0.137219642</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003713"><Properties><string name="Name">Jelly Stem</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">1088</token><token name="Shape">1</token><Color3 name="Color"><R>0.47450980</R><G>0.50588235</G><B>0.70980392</B></Color3><Vector3 name="Size"><X>0.9</X><Y>44.888658</Y><Z>0.9</Z></Vector3><CoordinateFrame name="CFrame"><X>173.197485</X><Y>27.444329</Y><Z>-3873.63683</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003714"><Properties><string name="Name">Jelly Glowing Bell</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.21</float><token name="Material">288</token><Color3 name="Color"><R>0.67450980</R><G>0.55294118</G><B>0.87843137</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>14.71824</X><Y>7.5760351</Y><Z>13.288205</Z></Vector3><CoordinateFrame name="CFrame"><X>173.197485</X><Y>49.888658</Y><Z>-3873.63683</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003715"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>10.561043</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>170.697485</X><Y>42.6318619</Y><Z>-3873.63683</Z><R00>0</R00><R01>-0.0946876212</R01><R02>-0.995507034</R02><R10>-0</R10><R11>-0.995507034</R11><R12>0.0946876212</R12><R20>-1</R20><R21>0</R21><R22>-0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003716"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>8.7501024</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>173.197485</X><Y>43.5136068</Y><Z>-3873.63683</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>-1</R11><R12>-0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003717"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>11.954959</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>175.697485</X><Y>41.9321269</Y><Z>-3873.63683</Z><R00>0</R00><R01>0.0836472937</R01><R02>-0.996495424</R02><R10>-0</R10><R11>-0.996495424</R11><R12>-0.0836472937</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003718"><Properties><string name="Name">Jelly Stem</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">1088</token><token name="Shape">1</token><Color3 name="Color"><R>0.47450980</R><G>0.50588235</G><B>0.70980392</B></Color3><Vector3 name="Size"><X>0.9</X><Y>32.470082</Y><Z>0.9</Z></Vector3><CoordinateFrame name="CFrame"><X>193.394004</X><Y>21.2350412</Y><Z>-3869.06788</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003719"><Properties><string name="Name">Jelly Glowing Bell</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.21</float><token name="Material">288</token><Color3 name="Color"><R>0.67450980</R><G>0.55294118</G><B>0.87843137</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>18.764184</X><Y>8.6356904</Y><Z>17.36377</Z></Vector3><CoordinateFrame name="CFrame"><X>193.394004</X><Y>37.4700825</Y><Z>-3869.06788</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003720"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>10.508289</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>190.894004</X><Y>30.2397827</Y><Z>-3869.06788</Z><R00>0</R00><R01>-0.095162968</R01><R02>-0.995461707</R02><R10>-0</R10><R11>-0.995461707</R11><R12>0.095162968</R12><R20>-1</R20><R21>0</R21><R22>-0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003721"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>10.866847</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>193.394004</X><Y>30.0366591</Y><Z>-3869.06788</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>-1</R11><R12>-0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003722"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>7.9912027</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>195.894004</X><Y>31.505889</Y><Z>-3869.06788</Z><R00>0</R00><R01>0.12513761</R01><R02>-0.992139395</R02><R10>-0</R10><R11>-0.992139395</R11><R12>-0.12513761</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003723"><Properties><string name="Name">Jelly Stem</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">1088</token><token name="Shape">1</token><Color3 name="Color"><R>0.47450980</R><G>0.50588235</G><B>0.70980392</B></Color3><Vector3 name="Size"><X>0.9</X><Y>50.239763</Y><Z>0.9</Z></Vector3><CoordinateFrame name="CFrame"><X>237.955929</X><Y>30.1198815</Y><Z>-3848.94152</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003724"><Properties><string name="Name">Jelly Glowing Bell</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.21</float><token name="Material">288</token><Color3 name="Color"><R>0.67450980</R><G>0.55294118</G><B>0.87843137</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>18.759936</X><Y>7.6684909</Y><Z>17.577571</Z></Vector3><CoordinateFrame name="CFrame"><X>237.955929</X><Y>55.239763</Y><Z>-3848.94152</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003725"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>9.4961105</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>235.455929</X><Y>48.5181077</Y><Z>-3848.94152</Z><R00>0</R00><R01>-0.105306273</R01><R02>-0.994439837</R02><R10>-0</R10><R11>-0.994439837</R11><R12>0.105306273</R12><R20>-1</R20><R21>0</R21><R22>-0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003726"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>13.995822</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>237.955929</X><Y>46.2418519</Y><Z>-3848.94152</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>-1</R11><R12>-0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003727"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>12.680993</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>240.455929</X><Y>46.9190115</Y><Z>-3848.94152</Z><R00>0</R00><R01>0.0788581747</R01><R02>-0.996885845</R02><R10>-0</R10><R11>-0.996885845</R11><R12>-0.0788581747</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003728"><Properties><string name="Name">Jelly Stem</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">1088</token><token name="Shape">1</token><Color3 name="Color"><R>0.47450980</R><G>0.50588235</G><B>0.70980392</B></Color3><Vector3 name="Size"><X>0.9</X><Y>45.872926</Y><Z>0.9</Z></Vector3><CoordinateFrame name="CFrame"><X>211.045339</X><Y>27.9364631</Y><Z>-3956.39403</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003729"><Properties><string name="Name">Jelly Glowing Bell</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.21</float><token name="Material">288</token><Color3 name="Color"><R>0.67450980</R><G>0.55294118</G><B>0.87843137</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>14.729854</X><Y>5.2023685</Y><Z>14.594389</Z></Vector3><CoordinateFrame name="CFrame"><X>211.045339</X><Y>50.8729262</Y><Z>-3956.39403</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003730"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>10.59348</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>208.545339</X><Y>43.5998382</Y><Z>-3956.39403</Z><R00>0</R00><R01>-0.0943976831</R01><R02>-0.995534569</R02><R10>-0</R10><R11>-0.995534569</R11><R12>0.0943976831</R12><R20>-1</R20><R21>0</R21><R22>-0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003731"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>14.337727</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>211.045339</X><Y>41.7040626</Y><Z>-3956.39403</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>-1</R11><R12>-0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003732"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>15.51697</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>213.545339</X><Y>41.1305692</Y><Z>-3956.39403</Z><R00>0</R00><R01>0.0644455708</R01><R02>-0.997921224</R02><R10>-0</R10><R11>-0.997921224</R11><R12>-0.0644455708</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003733"><Properties><string name="Name">Jelly Stem</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">1088</token><token name="Shape">1</token><Color3 name="Color"><R>0.47450980</R><G>0.50588235</G><B>0.70980392</B></Color3><Vector3 name="Size"><X>0.9</X><Y>40.234504</Y><Z>0.9</Z></Vector3><CoordinateFrame name="CFrame"><X>223.175402</X><Y>25.1172518</Y><Z>-3884.93733</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003734"><Properties><string name="Name">Jelly Glowing Bell</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.21</float><token name="Material">288</token><Color3 name="Color"><R>0.67450980</R><G>0.55294118</G><B>0.87843137</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>14.158196</X><Y>7.3300471</Y><Z>13.894217</Z></Vector3><CoordinateFrame name="CFrame"><X>223.175402</X><Y>45.2345035</Y><Z>-3884.93733</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003735"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>10.646845</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>220.675402</X><Y>37.934614</Y><Z>-3884.93733</Z><R00>0</R00><R01>-0.0939245352</R01><R02>-0.99557932</R02><R10>-0</R10><R11>-0.99557932</R11><R12>0.0939245352</R12><R20>-1</R20><R21>0</R21><R22>-0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003736"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>7.206525</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>223.175402</X><Y>39.631241</Y><Z>-3884.93733</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>-1</R11><R12>-0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003737"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>17.105154</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>225.675402</X><Y>34.6965543</Y><Z>-3884.93733</Z><R00>0</R00><R01>0.0584619102</R01><R02>-0.99828964</R02><R10>-0</R10><R11>-0.99828964</R11><R12>-0.0584619102</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003738"><Properties><string name="Name">Jelly Stem</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">1088</token><token name="Shape">1</token><Color3 name="Color"><R>0.47450980</R><G>0.50588235</G><B>0.70980392</B></Color3><Vector3 name="Size"><X>0.9</X><Y>46.462974</Y><Z>0.9</Z></Vector3><CoordinateFrame name="CFrame"><X>176.068001</X><Y>28.231487</Y><Z>-3881.74094</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003739"><Properties><string name="Name">Jelly Glowing Bell</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.21</float><token name="Material">288</token><Color3 name="Color"><R>0.67450980</R><G>0.55294118</G><B>0.87843137</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>11.961521</X><Y>7.059168</Y><Z>15.189912</Z></Vector3><CoordinateFrame name="CFrame"><X>176.068001</X><Y>51.4629741</Y><Z>-3881.74094</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003740"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>17.759597</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>173.568001</X><Y>40.5972639</Y><Z>-3881.74094</Z><R00>0</R00><R01>-0.0563075852</R01><R02>-0.998413469</R02><R10>-0</R10><R11>-0.998413469</R11><R12>0.0563075852</R12><R20>-1</R20><R21>0</R21><R22>-0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003741"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>9.8278945</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>176.068001</X><Y>44.5490268</Y><Z>-3881.74094</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>-1</R11><R12>-0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003742"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>12.803094</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>178.568001</X><Y>43.0809835</Y><Z>-3881.74094</Z><R00>0</R00><R01>0.0781061202</R01><R02>-0.996945051</R02><R10>-0</R10><R11>-0.996945051</R11><R12>-0.0781061202</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003743"><Properties><string name="Name">Jelly Stem</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">1088</token><token name="Shape">1</token><Color3 name="Color"><R>0.47450980</R><G>0.50588235</G><B>0.70980392</B></Color3><Vector3 name="Size"><X>0.9</X><Y>28.574289</Y><Z>0.9</Z></Vector3><CoordinateFrame name="CFrame"><X>209.033589</X><Y>19.2871446</Y><Z>-3841.76947</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003744"><Properties><string name="Name">Jelly Glowing Bell</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.21</float><token name="Material">288</token><Color3 name="Color"><R>0.67450980</R><G>0.55294118</G><B>0.87843137</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>16.684348</X><Y>6.4453138</Y><Z>12.058651</Z></Vector3><CoordinateFrame name="CFrame"><X>209.033589</X><Y>33.5742891</Y><Z>-3841.76947</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003745"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>17.959014</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>206.533589</X><Y>22.6087134</Y><Z>-3841.76947</Z><R00>0</R00><R01>-0.0556823433</R01><R02>-0.998448535</R02><R10>-0</R10><R11>-0.998448535</R11><R12>0.0556823433</R12><R20>-1</R20><R21>0</R21><R22>-0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003746"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>16.369093</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>209.033589</X><Y>23.3897425</Y><Z>-3841.76947</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>-1</R11><R12>-0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003747"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>12.679549</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>211.533589</X><Y>25.2542621</Y><Z>-3841.76947</Z><R00>0</R00><R01>0.0788671572</R01><R02>-0.996885135</R02><R10>-0</R10><R11>-0.996885135</R11><R12>-0.0788671572</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003748"><Properties><string name="Name">Jelly Stem</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">1088</token><token name="Shape">1</token><Color3 name="Color"><R>0.47450980</R><G>0.50588235</G><B>0.70980392</B></Color3><Vector3 name="Size"><X>0.9</X><Y>40.340415</Y><Z>0.9</Z></Vector3><CoordinateFrame name="CFrame"><X>201.607106</X><Y>25.1702073</Y><Z>-3927.46784</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003749"><Properties><string name="Name">Jelly Glowing Bell</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><float name="Transparency">0.21</float><token name="Material">288</token><Color3 name="Color"><R>0.67450980</R><G>0.55294118</G><B>0.87843137</B></Color3><token name="Shape">0</token><Vector3 name="Size"><X>18.547651</X><Y>7.6607735</Y><Z>12.718986</Z></Vector3><CoordinateFrame name="CFrame"><X>201.607106</X><Y>45.3404146</Y><Z>-3927.46784</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Locked">true</bool></Properties></Item><Item class="Part" referent="RBX0003750"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>10.41618</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>199.107106</X><Y>38.1563812</Y><Z>-3927.46784</Z><R00>0</R00><R01>-0.0960044839</R01><R02>-0.995380901</R02><R10>-0</R10><R11>-0.995380901</R11><R12>0.0960044839</R12><R20>-1</R20><R21>0</R21><R22>-0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003751"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>13.74088</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>201.607106</X><Y>36.4699745</Y><Z>-3927.46784</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>-0</R10><R11>-1</R11><R12>-0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item><Item class="Part" referent="RBX0003752"><Properties><string name="Name">Jelly Tentacle</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><bool name="CanQuery">false</bool><bool name="CastShadow">false</bool><token name="Material">272</token><token name="Shape">1</token><Color3 name="Color"><R>0.63921569</R><G>0.62745098</G><B>0.86274510</B></Color3><Vector3 name="Size"><X>0.45</X><Y>10.028811</Y><Z>0.45</Z></Vector3><CoordinateFrame name="CFrame"><X>204.107106</X><Y>38.3509995</Y><Z>-3927.46784</Z><R00>0</R00><R01>0.0997127161</R01><R02>-0.995016268</R02><R10>-0</R10><R11>-0.995016268</R11><R12>-0.0997127161</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame></Properties></Item></Item></Item>
+        <Item referent="RBX0000779" class="Model">
+          <Properties>
+            <string name="Name">Zone_08_LavaRidge</string>
+          </Properties>
+          <Item referent="RBX0000780" class="Part">
+            <Properties>
+              <string name="Name">Water Surface</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">false</bool>
+              <float name="Transparency">0.13</float>
+              <token name="Material">272</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.38039216</R>
+                <G>0.24705882</G>
+                <B>0.34509804</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>300</X>
+                <Y>2</Y>
+                <Z>600</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>0</X>
+                <Y>-1</Y>
+                <Z>-4500</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000781" class="Part">
+            <Properties>
+              <string name="Name">Inner Channel Bank</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>82</X>
+                <Y>26</Y>
+                <Z>600</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-191</X>
+                <Y>-13</Y>
+                <Z>-4500</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000782" class="Part">
+            <Properties>
+              <string name="Name">Bank Ridge</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>40</X>
+                <Y>8</Y>
+                <Z>600</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-238</X>
+                <Y>3</Y>
+                <Z>-4500</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000783" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>18</X>
+                <Y>34</Y>
+                <Z>22</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-218</X>
+                <Y>21</Y>
+                <Z>-4760</Z>
+                <R00>0.9998477</R00>
+                <R01>0</R01>
+                <R02>0.01745241</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.01745241</R20>
+                <R21>0</R21>
+                <R22>0.9998477</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000784" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>9</X>
+                <Y>27</Y>
+                <Z>17</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-217</X>
+                <Y>17.5</Y>
+                <Z>-4708</Z>
+                <R00>0.9659258</R00>
+                <R01>0</R01>
+                <R02>0.258819</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.258819</R20>
+                <R21>0</R21>
+                <R22>0.9659258</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000785" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>13</X>
+                <Y>40</Y>
+                <Z>19</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-197</X>
+                <Y>24</Y>
+                <Z>-4656</Z>
+                <R00>0.9396926</R00>
+                <R01>0</R01>
+                <R02>-0.3420201</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.3420201</R20>
+                <R21>0</R21>
+                <R22>0.9396926</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000786" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>9</X>
+                <Y>16</Y>
+                <Z>19</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-229</X>
+                <Y>12</Y>
+                <Z>-4604</Z>
+                <R00>0.9925462</R00>
+                <R01>0</R01>
+                <R02>-0.1218693</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.1218693</R20>
+                <R21>0</R21>
+                <R22>0.9925462</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000787" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>19</X>
+                <Y>27</Y>
+                <Z>28</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-234</X>
+                <Y>17.5</Y>
+                <Z>-4552</Z>
+                <R00>0.9998477</R00>
+                <R01>0</R01>
+                <R02>-0.01745241</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.01745241</R20>
+                <R21>0</R21>
+                <R22>0.9998477</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000788" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>12</X>
+                <Y>35</Y>
+                <Z>29</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-198</X>
+                <Y>21.5</Y>
+                <Z>-4500</Z>
+                <R00>0.9781476</R00>
+                <R01>0</R01>
+                <R02>-0.2079117</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.2079117</R20>
+                <R21>0</R21>
+                <R22>0.9781476</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000789" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>22</X>
+                <Y>34</Y>
+                <Z>15</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-211</X>
+                <Y>21</Y>
+                <Z>-4448</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000790" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>18</X>
+                <Y>38</Y>
+                <Z>17</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-205</X>
+                <Y>23</Y>
+                <Z>-4396</Z>
+                <R00>0.9563048</R00>
+                <R01>0</R01>
+                <R02>-0.2923717</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.2923717</R20>
+                <R21>0</R21>
+                <R22>0.9563048</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000791" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>15</X>
+                <Y>39</Y>
+                <Z>32</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-228</X>
+                <Y>23.5</Y>
+                <Z>-4344</Z>
+                <R00>0.9876883</R00>
+                <R01>0</R01>
+                <R02>0.1564345</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.1564345</R20>
+                <R21>0</R21>
+                <R22>0.9876883</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000792" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>23</X>
+                <Y>36</Y>
+                <Z>21</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-224</X>
+                <Y>22</Y>
+                <Z>-4292</Z>
+                <R00>0.9848078</R00>
+                <R01>0</R01>
+                <R02>-0.1736482</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.1736482</R20>
+                <R21>0</R21>
+                <R22>0.9848078</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000793" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>20</X>
+                <Y>40</Y>
+                <Z>29</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>-204</X>
+                <Y>24</Y>
+                <Z>-4240</Z>
+                <R00>0.9945219</R00>
+                <R01>0</R01>
+                <R02>-0.1045285</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.1045285</R20>
+                <R21>0</R21>
+                <R22>0.9945219</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000794" class="Part">
+            <Properties>
+              <string name="Name">Inner Channel Bank</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>82</X>
+                <Y>26</Y>
+                <Z>600</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>191</X>
+                <Y>-13</Y>
+                <Z>-4500</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000795" class="Part">
+            <Properties>
+              <string name="Name">Bank Ridge</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">true</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>40</X>
+                <Y>8</Y>
+                <Z>600</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>238</X>
+                <Y>3</Y>
+                <Z>-4500</Z>
+                <R00>1</R00>
+                <R01>0</R01>
+                <R02>0</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0</R20>
+                <R21>0</R21>
+                <R22>1</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000796" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>11</X>
+                <Y>16</Y>
+                <Z>28</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>227</X>
+                <Y>12</Y>
+                <Z>-4760</Z>
+                <R00>0.9816272</R00>
+                <R01>0</R01>
+                <R02>0.190809</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.190809</R20>
+                <R21>0</R21>
+                <R22>0.9816272</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000797" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>18</X>
+                <Y>20</Y>
+                <Z>17</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>212</X>
+                <Y>14</Y>
+                <Z>-4708</Z>
+                <R00>0.9612617</R00>
+                <R01>0</R01>
+                <R02>0.2756374</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.2756374</R20>
+                <R21>0</R21>
+                <R22>0.9612617</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000798" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>21</X>
+                <Y>41</Y>
+                <Z>29</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>204</X>
+                <Y>24.5</Y>
+                <Z>-4656</Z>
+                <R00>0.9993908</R00>
+                <R01>0</R01>
+                <R02>-0.0348995</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.0348995</R20>
+                <R21>0</R21>
+                <R22>0.9993908</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000799" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>22</X>
+                <Y>18</Y>
+                <Z>26</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>223</X>
+                <Y>13</Y>
+                <Z>-4604</Z>
+                <R00>0.9998477</R00>
+                <R01>0</R01>
+                <R02>0.01745241</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.01745241</R20>
+                <R21>0</R21>
+                <R22>0.9998477</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000800" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>16</X>
+                <Y>23</Y>
+                <Z>16</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>199</X>
+                <Y>15.5</Y>
+                <Z>-4552</Z>
+                <R00>0.9902681</R00>
+                <R01>0</R01>
+                <R02>0.1391731</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.1391731</R20>
+                <R21>0</R21>
+                <R22>0.9902681</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000801" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>11</X>
+                <Y>38</Y>
+                <Z>25</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>205</X>
+                <Y>23</Y>
+                <Z>-4500</Z>
+                <R00>0.9781476</R00>
+                <R01>0</R01>
+                <R02>-0.2079117</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.2079117</R20>
+                <R21>0</R21>
+                <R22>0.9781476</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000802" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>11</X>
+                <Y>36</Y>
+                <Z>20</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>227</X>
+                <Y>22</Y>
+                <Z>-4448</Z>
+                <R00>0.9781476</R00>
+                <R01>0</R01>
+                <R02>-0.2079117</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.2079117</R20>
+                <R21>0</R21>
+                <R22>0.9781476</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000803" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>14</X>
+                <Y>27</Y>
+                <Z>15</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>202</X>
+                <Y>17.5</Y>
+                <Z>-4396</Z>
+                <R00>0.9876883</R00>
+                <R01>0</R01>
+                <R02>0.1564345</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>-0.1564345</R20>
+                <R21>0</R21>
+                <R22>0.9876883</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000804" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>15</X>
+                <Y>44</Y>
+                <Z>34</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
+                <X>213</X>
+                <Y>26</Y>
+                <Z>-4344</Z>
+                <R00>0.9998477</R00>
+                <R01>0</R01>
+                <R02>-0.01745241</R02>
+                <R10>0</R10>
+                <R11>1</R11>
+                <R12>0</R12>
+                <R20>0.01745241</R20>
+                <R21>0</R21>
+                <R22>0.9998477</R22>
+              </CoordinateFrame>
+              <bool name="Locked">true</bool>
+            </Properties>
+          </Item>
+          <Item referent="RBX0000805" class="Part">
+            <Properties>
+              <string name="Name">Bank Rock Formation</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CastShadow">true</bool>
+              <float name="Transparency">0</float>
+              <token name="Material">864</token>
+              <token name="Shape">1</token>
+              <Color3 name="Color">
+                <R>0.86666667</R>
+                <G>0.46274510</G>
+                <B>0.26666667</B>
+              </Color3>
+              <Vector3 name="Size">
+                <X>11</X>
+                <Y>18</Y>
+                <Z>16</Z>
+              </Vector3>
+              <CoordinateFrame name="CFrame">
